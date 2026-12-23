@@ -46,7 +46,7 @@ These six official hub artwork previews link directly to the corresponding hub's
 
 ## Public Spider Web Connection
 
-This repository is listed in the [TRTT Voyage public Spider Web directory](https://trtt-voyage.github.io/TRTT-Voyage-Publishing-Website/spider-web.html) as a affiliate-offer truth-verification workspace.
+This repository is listed in the [TRTT Voyage public Spider Web directory](https://trtt-voyage.github.io/TRTT-Voyage-Publishing-Website/spider-web.html) as an affiliate-offer truth-verification workspace.
 
 - **Relationship:** Public portfolio discovery and navigation only.
 - **Technical dependency:** false.
